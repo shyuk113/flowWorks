@@ -36,5 +36,13 @@ out/
 ### VS Code ###
 .vscode/
 
+rag/data/raw/*
+!rag/data/raw/.gitkeep
+
 ### Env ###
 .env
+
+### Python ###
+__pycache__/
+*.py[cod]
+.venv/
